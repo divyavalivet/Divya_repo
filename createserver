@@ -1,0 +1,24 @@
+//import express from "express";
+const express = require("express");
+require("./conn");
+const app = express();
+const port = 4000 || process.env.PORT;
+
+app.get("/",(req,res) => {
+    res.send("Hey, server is running fine")
+});
+
+app.get("/product",(req,res)=> {
+    res.json ([{ id:1, name: "roduct 1",price : 100},
+    { id :2, name :" Product 2", price : 200},
+    {id : 3,name : "Prouct 3", price : 300}]);
+});
+
+//get routes/offers : [{name,discount,expiry}]
+
+
+//listen mean start the server at port 4000
+app.listen(port,()=> {
+    console.log(`Server is running on port ${port}`);
+});
+
