@@ -1,14 +1,11 @@
-const {default : mongoose, model } = require ("mongoose");
+const {default : mongoose } = require ("mongoose");
 
-const prodschema =  new mongoose.schema( 
-    {
-        id : String,
-        name: String,
-        price: Number,
-        category : String,
-        instock : Boolean,
-        description : String,
-        product_img : String });
+const productSchema = new mongoose.Schema({
+    name : String,
+    price : Number,
+    category : String,
+    brand : String,
+    rating : Number
+});
 
-    module.exports = mongoose model('product_model',prodschema);
-
+module.exports = mongoose.model("Product", productSchema);

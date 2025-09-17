@@ -4,6 +4,7 @@
   "description": "full stack ",
   "main": "main.js",
   "scripts": {
+    "dev": "nodemon createserver.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
